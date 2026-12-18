@@ -1,5 +1,6 @@
 bin/
 obj/
+TestResults/
 .sdk-temp/
 dotnet-install.ps1
 .runtime/
